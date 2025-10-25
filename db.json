@@ -1,0 +1,25 @@
+{
+  "ljubimci": [
+    {
+      "id": 1,
+      "ime": "Maza",
+      "vrsta": "mačka",
+      "slika": "https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg",
+      "opis": "Umiljata tigrasta mačka, voli da se mazi i spava na jastuku."
+    },
+    {
+      "id": 2,
+      "ime": "Rex",
+      "vrsta": "pas",
+      "slika": "https://th.bing.com/th/id/R.48fc039a3eec8811e5127831a5e69d97?rik=voaovk6FFZCaeA&riu=http%3a%2f%2fwallsdesk.com%2fwp-content%2fuploads%2f2017%2f01%2fDog-Images.jpg&ehk=M%2f0yT5Wv9Vleo7EboO%2bwtgHJ%2baw8kPs%2bVNP84fP7GgA%3d&risl=1&pid=ImgRaw&r=0",
+      "opis": "Veseli pas koji obožava šetnje i igru sa decom."
+    },
+    {
+      "id": 3,
+      "ime": "Bobi",
+      "vrsta": "pas",
+      "slika": "https://placedog.net/400/300?id=15",
+      "opis": "Mirni pas srednje veličine, voli da se izležava u dvorištu."
+    }
+  ]
+}

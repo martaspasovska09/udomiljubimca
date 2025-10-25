@@ -1,0 +1,83 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# -----------------
+# Client / Node
+# -----------------
+node_modules/
+client/node_modules/
+/.pnp
+/.pnp.js
+
+# client build / coverage
+client/build/
+client/coverage/
+
+# client envs and logs
+client/.env
+client/.env.local
+client/.env.development.local
+client/.env.test.local
+client/.env.production.local
+client/npm-debug.log*
+client/yarn-debug.log*
+client/yarn-error.log*
+
+# -----------------
+# Python / Server
+# -----------------
+# Virtual environments
+server/venv/
+venv/
+.venv/
+
+# Byte-compiled / caches
+__pycache__/
+server/__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+
+# Packaging
+pip-wheel-metadata/
+*.egg-info/
+
+# -----------------
+# Test / Coverage
+# -----------------
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# -----------------
+# IDEs and Editors
+# -----------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------
+# OS files
+# -----------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------
+# Logs and misc
+# -----------------
+logs/
+*.log
+node_repl_history
+npm-debug.log*
+
+# Ignore built or temporary files
+dist/
+/.parcel-cache/
+
+# Server-specific compiled files
+server/*.pyc
+
+
