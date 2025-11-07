@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+client/node_modules
+client/build
+server/__pycache__
+server/.pytest_cache
+server/venv
+server/.venv
+*.log
+.DS_Store
+
